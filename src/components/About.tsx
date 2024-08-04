@@ -1,0 +1,30 @@
+import { useTranslation } from 'react-i18next';
+import './styles.css';
+import { Card, Typography, Space } from 'antd';
+
+const { Text, Link } = Typography;
+
+const About = () => {
+  const { t } = useTranslation();
+
+  return (
+    <Card className='aboutCard'>
+      <Space direction="vertical" size="middle" style={{ display: 'flex' }}>
+        <div className='contactsElement'>
+          <Text className='aboutText'>{t('email')}:</Text>
+          <Text className='aboutText'>mitrofanovvladislav2004@gmail.com</Text>
+        </div>
+        <div className='contactsElement'>
+          <Text className='aboutText'>{t('telegram')}:</Text>
+          <Link href="https://t.me/nayfort" target="_blank" className='aboutText'>https://t.me/nayfort</Link>
+        </div>
+        <div className='contactsElement'>
+          <Text className='aboutText'>{t('portfolio')}:</Text>
+          <Link href="https://github.com/nayfort" target="_blank" className='aboutText'>https://github.com/nayfort</Link>
+        </div>
+      </Space>
+    </Card>
+  );
+};
+
+export default About;
