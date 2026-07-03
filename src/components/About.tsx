@@ -23,7 +23,7 @@ const About = () => {
           <Link href="https://t.me/nayfort" target="_blank" className='aboutText'><a className='profileLinks'>nayfort</a></Link>
         </div>
         <div className='contactsElement'>
-          <Text className='aboutText'>{t('portfolio')}:</Text>
+          <Text className='aboutText'>{t('git')}:</Text>
           <Link href="https://github.com/nayfort" target="_blank" className='aboutText'><a className='profileLinks'>nayfort</a></Link>
         </div>
       </Space>
