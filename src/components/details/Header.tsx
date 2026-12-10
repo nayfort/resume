@@ -6,13 +6,11 @@ import { useTranslation } from "react-i18next";
 import { Dropdown } from "antd";
 import en from "../../assets/enFlag.png";
 import ua from "../../assets/uaFlag.png";
-import pl from "../../assets/plFlag.png";
 import "./styles.css";
 
 const languages = {
   en: { flag: en, label: "English" },
   ua: { flag: ua, label: "Українська" },
-  pl: { flag: pl, label: "Polski" },
 };
 
 const Header: React.FC = () => {

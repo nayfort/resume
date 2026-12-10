@@ -9,7 +9,7 @@ export default function Langs() {
       className="languagesCard"
     >
       <dl className="languageLevels">
-        {(["english", "polish", "ukrainian"] as const).map((key) => (
+        {(["english", "ukrainian"] as const).map((key) => (
           <div key={key}>
             <dt>{t(`spoken.${key}.name`)}</dt>
             <dd>{t(`spoken.${key}.level`)}</dd>
