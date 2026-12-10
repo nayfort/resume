@@ -1,4 +1,4 @@
-# 👋 Vladyslav Mytrofanov — Interactive Resume
+# 👋 Vladyslav - Resume
 
 ![Vite](https://img.shields.io/badge/Vite-B73BFE?logo=vite&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
@@ -6,14 +6,14 @@
 ![Deploy](https://img.shields.io/badge/deployed-live-brightgreen)
 
 A desktop & mobile-responsive interactive resume, built as a real web application
-instead of a static PDF — with theming, i18n, and a component-driven architecture.
+instead of a static PDF with theming, i18n, and a component-driven architecture.
 
 🔗 **Live website:** [Open](https://resume-seven-rouge.vercel.app/)
 
 ## ✨ Features
 
 - 🌗 Light / dark theme with persisted preference
-- 🌍 Multi-language support (EN / UA / PL — i18n)
+- 🌍 Multi-language support (EN / UA - i18n)
 - 📱 Fully responsive layout for desktop and mobile
 - ⚡ Built with Vite for fast dev/build performance
 - 🧩 Component-based architecture (React + TypeScript)
@@ -82,7 +82,6 @@ src/
 
 - **Email:** mitrofanovvladislav2004@gmail.com
 - **LinkedIn:** [Vladyslav Mytrofanov](https://linkedin.com/in/nayfort)
-- **Telegram:** [@nayfort](https://t.me/nayfort)
 
 ## 📄 License
 
@@ -92,7 +91,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 - Update contact details in `src/data/profile.ts`.
 - Update employment metadata in `src/data/experience.ts` and technologies in `src/data/skills.ts`.
-- Keep the English, Ukrainian and Polish JSON translations in `src/utils/i18n/locales` aligned. TypeScript checks translation keys against the English resource.
+- Keep the English and Ukrainian JSON translations in `src/utils/i18n/locales` aligned. TypeScript checks translation keys against the English resource.
 - Use `SectionCard` for titled resume sections, `TagList` for technology lists and `ExternalLink` for links that should preserve the resume tab.
 - UI components render content; hooks own browser subscriptions and clipboard timer cleanup. Print styling is separate from screen styling.
 - Before submitting changes, run `npm run lint`, `npm run format:check` and `npm run build`.
