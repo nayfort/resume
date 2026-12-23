@@ -101,3 +101,61 @@
     display: none !important;
   }
 }
+
+@media print {
+  @page {
+    margin: 11mm 13mm;
+  }
+  .contentContainer {
+    display: block;
+  }
+  .contentContainer .ant-card-body,
+  .contentContainer .headerCvComponent .ant-card-body {
+    padding: 5px 0;
+  }
+  .contentContainer .ant-card-head-title {
+    padding: 4px 0;
+  }
+  .contentContainer .ant-card-head-title h2,
+  .sectionTitle {
+    margin: 6px 0;
+    font-size: 13pt;
+  }
+  .contentContainer .contributionList,
+  .heroCopy .heroDescription,
+  .contentContainer .educationEntry {
+    font-size: 10pt;
+    line-height: 1.36;
+  }
+  .contentContainer .contributionList li {
+    margin: 2px 0;
+  }
+  .contentContainer .skillsGrid,
+  .contentContainer .contactGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 16px;
+  }
+  .contentContainer .tagList li {
+    font-size: 8pt;
+    padding: 1px 4px;
+  }
+  .contentContainer .contactItem {
+    padding: 2px 0;
+  }
+  .contentContainer .contactItem a {
+    font-size: 10pt;
+  }
+  .contentContainer .experienceGrid {
+    display: block;
+  }
+  .contentContainer .aboutCard {
+    break-inside: avoid;
+  }
+}
+
+@media print {
+  .skillsCard {
+    break-before: page;
+  }
+}

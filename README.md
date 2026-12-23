@@ -97,3 +97,5 @@ This project is open source and available under the [MIT License](LICENSE).
 - Before submitting changes, run `npm run lint`, `npm run format:check` and `npm run build`.
 
 Run `npm run check` for lint, formatting, build and browser tests. Install Chromium with `npx playwright install chromium` first. After changing resume content, run `npm run pdf` to regenerate both PDF downloads before committing.
+
+Vercel runs `npm run verify` before publishing. This checks lint, formatting, compilation, translation coverage and both PDF files. Run the Chromium suite separately with `npm test`.
