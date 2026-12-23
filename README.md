@@ -8,7 +8,7 @@
 A desktop & mobile-responsive interactive resume, built as a real web application
 instead of a static PDF with theming, i18n, and a component-driven architecture.
 
-🔗 **Live website:** [Open](https://resume-seven-rouge.vercel.app/)
+🔗 **Live website:** [Open](https://nayfort.vercel.app/)
 
 ## ✨ Features
 
@@ -19,7 +19,7 @@ instead of a static PDF with theming, i18n, and a component-driven architecture.
 - 🧩 Component-based architecture (React + TypeScript)
 - Section navigation with active-section highlighting
 - Email copy confirmation and back-to-top navigation
-- Print stylesheet for browser printing / saving to PDF
+- Direct PDF download in the selected language
 
 ## 🛠 Tech Stack
 
@@ -95,3 +95,5 @@ This project is open source and available under the [MIT License](LICENSE).
 - Use `SectionCard` for titled resume sections, `TagList` for technology lists and `ExternalLink` for links that should preserve the resume tab.
 - UI components render content; hooks own browser subscriptions and clipboard timer cleanup. Print styling is separate from screen styling.
 - Before submitting changes, run `npm run lint`, `npm run format:check` and `npm run build`.
+
+Run `npm run check` for lint, formatting, build and browser tests. Install Chromium with `npx playwright install chromium` first. After changing resume content, run `npm run pdf` to regenerate both PDF downloads before committing.

@@ -12,7 +12,7 @@ import "../print.css";
 const { Title } = Typography;
 
 const Resume: React.FC = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [showBackToTop, setShowBackToTop] = useState(false);
   useEffect(() => {
     const updateScroll = () => setShowBackToTop(window.scrollY > 600);
@@ -60,13 +60,13 @@ const Resume: React.FC = () => {
                 <ExternalLink className="actionButton" href={profile.linkedin}>
                   LinkedIn <span aria-hidden="true">↗</span>
                 </ExternalLink>
-                <button
+                <a
                   className="actionButton"
-                  type="button"
-                  onClick={() => window.print()}
+                  download
+                  href={`/Vladyslav-Mytrofanov-${i18n.resolvedLanguage === "ua" ? "ua" : "en"}.pdf`}
                 >
                   {t("printAction")}
-                </button>
+                </a>
               </div>
             </Col>
           </Row>

@@ -13,7 +13,10 @@
     "lint:fix": "eslint 'src/**/*.{js,jsx,ts,tsx}' --fix",
     "format": "prettier --write src eslint.config.js",
     "preview": "vite preview",
-    "format:check": "prettier --check src eslint.config.js"
+    "format:check": "prettier --check src eslint.config.js",
+    "test": "npm run build && playwright test",
+    "pdf": "npm run build && node scripts/pdf.mjs",
+    "check": "npm run lint && npm run format:check && npm test"
   },
   "dependencies": {
     "antd": "^5.19.4",
@@ -24,6 +27,7 @@
     "react-i18next": "^15.0.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.63.0",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
     "@typescript-eslint/eslint-plugin": "^8.71.0",
